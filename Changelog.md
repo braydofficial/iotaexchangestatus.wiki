@@ -5,5 +5,8 @@ On this page all major changes to the code and therefore the website are documen
 - Positioned the buttons to vote below the statistics and added a text to explain, that people can send their vote by pressing one of the buttons.
 - Added the link to this GitHub repo to the footer
 - Added Bitrue as an exchange
+- Added iota.php as libary/submodule
+- Added function to fetch IOTA wallet balances
+- Display balance for Binance.com hot & cold wallet
 ## 02 January 2022
 Initial commit
